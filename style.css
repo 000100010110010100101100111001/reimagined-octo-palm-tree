@@ -1,0 +1,104 @@
+:root {
+    color-scheme: dark;
+    --background: #101610;
+    --panel: #171f18;
+    --border: #334437;
+    --text: #d9e2ce;
+    --muted: #8c9d85;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    transition: background .4s, color .4s;
+}
+
+main {
+    max-width: 1050px !important;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    font-weight: 400;
+    letter-spacing: -2px;
+}
+
+p, footer {
+    color: var(--muted);
+}
+
+.eyebrow {
+    font-family: monospace;
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.garden-panel {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--panel);
+    overflow: hidden;
+}
+
+.garden-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding: 14px 22px;
+    font-family: monospace;
+}
+
+.garden-scroll {
+    overflow: auto;
+    padding: 24px;
+}
+
+pre {
+    font: 12px/1.25 "Courier New", monospace;
+    color: var(--text);
+    margin: 0;
+    min-width: 720px;
+    white-space: pre;
+}
+
+.controls {
+    font-family: monospace;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.form-range::-webkit-slider-thumb {
+    background: #859e79;
+}
+
+.form-range::-moz-range-thumb {
+    background: #859e79;
+}
+
+footer {
+    font-size: 13px;
+}
+
+body.day {
+    color-scheme: light;
+    --background: #f0eee3;
+    --panel: #e6eadb;
+    --border: #b9c4ad;
+    --text: #344633;
+    --muted: #75816a;
+}
+
+body.day .btn-outline-light {
+    color: #344633;
+    border-color: #75816a;
+}
