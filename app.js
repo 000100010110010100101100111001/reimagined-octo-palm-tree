@@ -1,4 +1,4 @@
-const history = window.roseGrowth || [];
+﻿const history = window.roseGrowth || [];
 const garden = document.getElementById("garden");
 const timeline = document.getElementById("timeline");
 
@@ -186,3 +186,4 @@ document.getElementById("play").addEventListener("click", () => {
 });
 
 draw();
+
